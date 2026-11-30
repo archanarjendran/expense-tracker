@@ -11,7 +11,7 @@ A Streamlit app to track expenses, view a dashboard with charts, and manage a mo
 ## Run locally
 ```bash
 pip install -r requirements.txt
-streamlit run apps.py
+streamlit run app.py
 ```
 
 ## Data
